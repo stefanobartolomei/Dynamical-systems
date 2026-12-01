@@ -17,72 +17,6 @@ The examples include iterated maps, systems of ordinary differential equations, 
 | [Spatio-Temporal synchronization of coupled maps](Spatio-Temporal%20synchronization%20of%20coupled%20maps) | Spatially extended coupled-map simulations and examples of spatiotemporal synchronization and intermittency. |
 | [Cellular Automata](Cellular%20Automata) | Deterministic and stochastic cellular automata, including Conway's Game of Life. |
 
-## Main models
-
-### Logistic map
-
-A one-dimensional discrete system:
-
-$$
-x_{n+1}=r x_n(1-x_n).
-$$
-
-The scripts explore how the dynamics changes with the parameter $r$, including periodic and chaotic regimes.
-
-### Hénon map
-
-A two-dimensional discrete system:
-
-$$
-x_{n+1}=1+y_n-a x_n^2,
-\qquad
-y_{n+1}=b x_n.
-$$
-
-The analysis includes the attractor geometry, Lyapunov exponents, correlation dimension, and parameter-dependent bifurcations.
-
-### Lotka–Volterra model
-
-A continuous predator–prey system, written in rescaled variables as
-
-$$
-\dot{x}=K_x x(1-y),
-\qquad
-\dot{y}=-K_y y(1-x).
-$$
-
-The scripts illustrate population evolution and the associated phase-space flow.
-
-### Lorenz system
-
-A three-dimensional continuous system:
-
-$$
-\dot{x}=\sigma(y-x),
-\qquad
-\dot{y}=r x-y-xz,
-\qquad
-\dot{z}=xy-bz.
-$$
-
-The scripts explore its trajectories and attractor geometry through numerical integration and correlation-based diagnostics.
-
-## Synchronization
-
-The synchronization examples investigate how coupling affects the evolution of chaotic maps. For two symmetrically coupled maps, the update equations are
-
-$$
-x_{n+1}=(1-\gamma)f(x_n)+\gamma f(y_n),
-$$
-
-$$
-y_{n+1}=\gamma f(x_n)+(1-\gamma)f(y_n),
-$$
-
-where $\gamma$ is the coupling strength.
-
-Examples use Bernoulli and tent-type maps. Additional scripts investigate synchronization in spatially extended coupled-map systems.
-
 ## Getting started
 
 The code is written in MATLAB and organized by model.
@@ -93,3 +27,17 @@ The code is written in MATLAB and organized by model.
 4. Run the script to generate its numerical results and figures.
 
 Keep any helper functions in the same folder available on the MATLAB path. Model-specific README files provide additional details where available.
+
+## References
+
+The following books provide theoretical background for the models and numerical methods explored in this repository:
+
+- S. H. Strogatz,
+  *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering*,
+  3rd edition, Chapman & Hall/CRC (2024).
+  [Publisher](https://www.routledge.com/Nonlinear-Dynamics-and-Chaos/Strogatz/p/book/9780367026509)
+
+- M. Cencini, F. Cecconi, and A. Vulpiani,
+  *Chaos: From Simple Models to Complex Systems*,
+  World Scientific (2010).
+  [DOI](https://doi.org/10.1142/7351)
