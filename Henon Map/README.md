@@ -1,6 +1,56 @@
-The folder contains an analysis of the Henon Map: $x_{n+1} = 1 + y_n - a x_n^2$, $y_{n+1} = b x_n$ where $a$ is a free parameter and $b \in (-1,1)$.
+# Hénon Map
 
-In [Henon Map.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/d4c102d3209af5f9a23b2e92f1c147de9f137fb2/Henon%20Map/HenonMap.m) is simulated the dynamic for a specific value of the parameters ($a = 1.4$ and $b = 0.3$), chosen such that the evolution is chaotic. The characterization of the chaoticity nature of the map for those parameters' values is related with the positivity of one Lyapunov exponent $\lambda_1 >0$ so in [LyapunovExp.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/d4c102d3209af5f9a23b2e92f1c147de9f137fb2/Henon%20Map/LyapunovExp.m) both two Lyapunov exponents are estimated. Moreover, [CorrelationDimGP.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/d4c102d3209af5f9a23b2e92f1c147de9f137fb2/Henon%20Map/CorrelationDimGP.m) estimates the Correlation dimension $D(2)$, which bounds below the Fractal dimension $D_F$ of the Henon Map, whose dynamic for those values, being chaotic, draws a fractal structure. Also the Correlation function is calculated in [CorrelationF.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/9e7e9e3e01bfd22543a462395cb33b463a9f186e/Henon%20Map/CorrelationF.m).
+Numerical exploration of the two-dimensional Hénon map:
 
-Instead, in [LLE.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/9e7e9e3e01bfd22543a462395cb33b463a9f186e/Henon%20Map/LLE.m) and [Bifurcationdiagram.m](https://github.com/stefanobartolomei/Dynamical-systems/blob/9e7e9e3e01bfd22543a462395cb33b463a9f186e/Henon%20Map/Bifurcationdiagram.m) the maximum Lyapunov exponent and the bifurcation diagram are calculated fixing $b = 0.3$ and varying $a$, respectively. From those codes emerges for which values of $a$ the Henon map is chaotic.
+```math
+x_{n+1}=1+y_n-a x_n^2,
+\qquad
+y_{n+1}=b x_n.
+```
 
+The fixed-parameter examples use $a=1.4$ and $b=0.3$ to explore the Hénon attractor. Additional scripts vary $a$ while keeping $b=0.3$.
+
+The calculations investigate trajectory geometry, sensitivity to perturbations, temporal correlations, and changes in the dynamics as the control parameter varies.
+
+## Scripts
+
+| Script | Purpose |
+| --- | --- |
+| [HenonMap.m](HenonMap.m) | Iterates the map and plots its trajectory in the $(x,y)$ plane. |
+| [LyapunovExp.m](LyapunovExp.m) | Implements tangent-space estimates of the two Lyapunov exponents and reports a Kaplan–Yorke dimension estimate. |
+| [LLE.m](LLE.m) | Estimates the largest Lyapunov exponent as a function of $a$, with $b$ fixed. |
+| [Bifurcationdiagram.m](Bifurcationdiagram.m) | Plots late-time values of $x_n$ as a function of $a$, with $b$ fixed. |
+| [CorrelationF.m](CorrelationF.m) | Computes a time-lag correlation function for $x_n$. |
+| [CorrelationDimGP.m](CorrelationDimGP.m) | Estimates the correlation dimension using a Grassberger–Procaccia correlation-sum calculation. |
+
+## Dynamical and geometric diagnostics
+
+A positive largest Lyapunov exponent indicates exponential sensitivity to small perturbations along the sampled trajectory.
+
+For two exponents satisfying $\lambda_1>0>\lambda_2$, the Kaplan–Yorke dimension estimate is
+
+```math
+D_{\mathrm{KY}}=1+\frac{\lambda_1}{|\lambda_2|}.
+```
+
+The correlation dimension is estimated independently from the scaling
+
+```math
+C(\varepsilon)\propto\varepsilon^{D_2},
+```
+
+where $C(\varepsilon)$ measures the fraction of pairs of trajectory points separated by less than $\varepsilon$.
+
+These diagnostics describe different aspects of the dynamics. In particular, $D_2$ and $D_{\mathrm{KY}}$ are distinct dimension estimates and should be identified explicitly when reporting results.
+
+## Usage
+
+Open this folder in MATLAB and run the desired script.
+
+Start with `HenonMap.m` to visualize the attractor. Use `LLE.m` and `Bifurcationdiagram.m` to investigate parameter dependence, and the correlation scripts to explore temporal and geometric properties.
+
+Parameters, initial conditions, iteration counts, and fitting ranges are defined within each file. Check convergence with trajectory length and, for the correlation dimension, the selected scaling interval before reporting quantitative estimates.
+
+## References
+
+See the [main references](../README.md#references).
