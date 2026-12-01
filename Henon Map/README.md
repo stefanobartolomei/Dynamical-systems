@@ -27,7 +27,7 @@ The calculations investigate trajectory geometry, sensitivity to perturbations, 
 
 A positive largest Lyapunov exponent indicates exponential sensitivity to small perturbations along the sampled trajectory.
 
-For two exponents satisfying $\lambda_1>0>\lambda_2$, the Kaplan–Yorke dimension estimate is
+For two Lyapunov exponents satisfying $\lambda_1>0>\lambda_2$ and $\lambda_1+\lambda_2<0$, the Kaplan–Yorke dimension estimate is
 
 ```math
 D_{\mathrm{KY}}=1+\frac{\lambda_1}{|\lambda_2|}.
