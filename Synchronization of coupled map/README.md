@@ -32,7 +32,7 @@ $$
 f(x)=
 \begin{cases}
 x/p, & 0\leq x<p,\\
-(1-x)/(1-p), & p\leq x\leq1,
+(1-x)/(1-p), & p\leq x\leq 1,
 \end{cases}
 \qquad 0<p<1.
 $$
