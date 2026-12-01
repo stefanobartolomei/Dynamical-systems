@@ -28,14 +28,14 @@ $$
 
 The skew tent map is defined by
 
-```math
+$$
 f(x)=
 \begin{cases}
 \dfrac{x}{p}, & 0\leq x<p,\\
 \dfrac{1-x}{1-p}, & p\leq x\leq 1.
 \end{cases}
 \qquad 0<p<1.
-```
+$$
 
 The parameter $p$ determines the position of the peak. The symmetric tent map is recovered for $p=1/2$.
 
