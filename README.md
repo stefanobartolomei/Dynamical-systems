@@ -19,7 +19,7 @@ The examples include iterated maps, systems of ordinary differential equations, 
 
 ## Getting started
 
-The code is written in MATLAB and organized by model.
+The code is written in MATLAB (tested release **R2024b**) and organized by model.
 
 1. Download or clone the repository.
 2. Open MATLAB and set the current folder to the example you want to explore.
