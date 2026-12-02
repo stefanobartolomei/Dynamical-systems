@@ -30,8 +30,6 @@ Keep any helper functions in the same folder available on the MATLAB path. Model
 
 ## References
 
-The following books provide theoretical background for the models and numerical methods explored in this repository:
-
 - S. H. Strogatz,
   *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering*,
   3rd edition, Chapman & Hall/CRC (2024).
