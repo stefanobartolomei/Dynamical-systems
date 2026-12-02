@@ -41,3 +41,9 @@ The following books provide theoretical background for the models and numerical 
   *Chaos: From Simple Models to Complex Systems*,
   World Scientific (2010).
   [DOI](https://doi.org/10.1142/7351)
+
+### Software
+
+- The MathWorks, Inc., *MATLAB*, Release R2024b,
+  Natick, Massachusetts (2024).
+  [Website](https://www.mathworks.com/products/matlab.html).
