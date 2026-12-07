@@ -64,7 +64,3 @@ Open this folder in MATLAB and run the desired script.
 Adjust `L`, `T`, `epsilon`, and, for the two-replica examples, `gamma` within the selected file. The local map is also defined within each script.
 
 Initial conditions are random. Replace `rng shuffle` with a fixed seed, such as `rng(1)`, to reproduce a particular run.
-
-## References
-
-See the [main references](../README.md#references).
