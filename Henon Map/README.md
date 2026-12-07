@@ -50,7 +50,3 @@ Open this folder in MATLAB and run the desired script.
 Start with `HenonMap.m` to visualize the attractor. Use `LLE.m` and `Bifurcationdiagram.m` to investigate parameter dependence, and the correlation scripts to explore temporal and geometric properties.
 
 Parameters, initial conditions, iteration counts, and fitting ranges are defined within each file. Check convergence with trajectory length and, for the correlation dimension, the selected scaling interval before reporting quantitative estimates.
-
-## References
-
-See the [main references](../README.md#references).
