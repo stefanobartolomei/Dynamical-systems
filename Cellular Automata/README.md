@@ -50,7 +50,3 @@ Open this folder in MATLAB and run `CA.m`, `CAStocastic.m`, or `GameofLife.m`.
 Keep the helper functions in the same folder or on the MATLAB path.
 
 For reproducible one-dimensional experiments, replace `rng shuffle` with a fixed seed, such as `rng(1)`. For Game of Life, place the seed before the initial grid is generated.
-
-## References
-
-See the [main references](../README.md#references).
