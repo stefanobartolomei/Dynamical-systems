@@ -39,7 +39,3 @@ Open this folder in MATLAB and run the desired script.
 Start with `Lorenz.m` to visualize the attractor. Use the other scripts to explore temporal correlations and attractor geometry.
 
 Parameters, initial conditions, integration settings, and fitting ranges are defined within each file. The scripts use different integration schemes, so review their settings when comparing results.
-
-## References
-
-See the [main references](../README.md#references).
