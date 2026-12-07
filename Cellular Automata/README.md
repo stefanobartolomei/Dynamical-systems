@@ -51,12 +51,6 @@ Keep the helper functions in the same folder or on the MATLAB path.
 
 For reproducible one-dimensional experiments, replace `rng shuffle` with a fixed seed, such as `rng(1)`. For Game of Life, place the seed before the initial grid is generated.
 
-## Implementation note
-
-The one-dimensional update helpers require revision to reproduce standard elementary cellular automata faithfully. The neighborhood encoding must distinguish all eight ordered binary triples, and every update must be computed from an unchanged copy of the previous generation.
-
-Until these changes are made, the default deterministic output should not be interpreted as a verified implementation of Rule 110.
-
 ## References
 
 See the [main references](../README.md#references).
