@@ -26,7 +26,3 @@ Keep both files in the same folder and run `LotkaVolterra.m` from MATLAB. The sc
 Adjust the rates, time step, number of integration steps, and number of trajectories within the script.
 
 Initial populations are selected randomly. To reproduce a particular run, replace `rng shuffle` with a fixed seed, such as `rng(1)`.
-
-## References
-
-See the [main references](../README.md#references).
