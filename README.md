@@ -45,3 +45,24 @@ Keep any helper functions in the same folder available on the MATLAB path. Model
 - The MathWorks, Inc., *MATLAB*, Release R2024b,
   Natick, Massachusetts (2024).
   [Website](https://www.mathworks.com/products/matlab.html).
+
+## Citation
+
+If you use the code, notebooks, or results provided in this repository
+in your research, please cite this work as follows:
+
+> S. Bartolomei, *Numerical Studies of Nonlinear Dynamical Systems and Chaos*,
+> GitHub repository (2026).
+> https://github.com/stefanobartolomei/Dynamical-systems
+
+### BibTeX
+
+```bibtex
+@misc{Bartolomei2026DynamicalSystems,
+  author       = {Bartolomei, Stefano},
+  title        = {Numerical Studies of Nonlinear Dynamical Systems and Chaos},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/stefanobartolomei/Dynamical-systems}
+}
+```
